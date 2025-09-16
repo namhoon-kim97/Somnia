@@ -19,5 +19,3 @@ Share your dreams with others and explore a community of imagination.
 - **Backend**: Spring Boot (Java), JPA, Redis, MySQL  
 - **AI**: Whisper (STT), Stable Diffusion / DALL·E, Text-to-Video API  
 - **Infra**: AWS S3, CloudFront, Docker  
-
----
